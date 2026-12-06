@@ -38,10 +38,6 @@ To remove the environment later:
 conda env remove -n qc-physics
 ```
 
-## Notes
-
-The examples use small state-vector simulations for clarity. They illustrate algorithms and physics concepts; they do not establish a general quantum advantage. Exact state-vector simulation scales exponentially with the number of qubits.
-
 ## References
 
 - [PennyLane Codebook](https://pennylane.ai/codebook)

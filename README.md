@@ -1,6 +1,6 @@
 # Quantum Computing with PennyLane for Physics
 
-Teaching materials for a four-part introduction to gate-based quantum computing, designed for undergraduate physics students. The notebooks use **PennyLane only**; no Qiskit installation is required.
+Teaching materials for a four-part introduction to gate-based quantum computing, designed for undergraduate physics students. The notebooks use **PennyLane only**.
 
 ## Course outline
 

@@ -1,0 +1,12 @@
+name: qc-physics
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pennylane
+  - numpy
+  - scipy
+  - matplotlib
+  - jupyter
+  - notebook
+  - ipykernel

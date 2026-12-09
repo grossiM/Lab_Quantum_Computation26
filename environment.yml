@@ -3,10 +3,12 @@ channels:
   - conda-forge
 dependencies:
   - python=3.11
-  - "pennylane>=0.43.0"
   - numpy
   - scipy
   - matplotlib
   - jupyter
   - notebook
   - ipykernel
+  - pip
+  - pip:
+      - "pennylane>=0.43.0"
